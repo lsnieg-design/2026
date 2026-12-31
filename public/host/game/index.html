@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Trivia | Juegos de Año Nuevo 2026/2027</title>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../../css/base.css">
+        <link rel="stylesheet" href="../../css/hostGameView.css">
+    </head>
+    <body>
+        <canvas id="confettiCanvas"></canvas>
+
+        <div class="top-bar">
+            <a href="../" class="btn-ghost">Volver al lobby</a>
+        </div>
+
+        <div class="game-topbar">
+            <span id="questionNum" class="pill tnum">Pregunta 1 / x</span>
+            <span id="timerText" class="pill pill-timer tnum">Tiempo <span id="num">40</span></span>
+            <span id="playersAnswered" class="pill tnum">Respondieron 0 / x</span>
+        </div>
+
+        <div id="pendingPanel" class="pending-panel">
+            <span class="pending-label">Faltan responder:</span>
+            <div id="pendingList" class="pending-chip-list"></div>
+        </div>
+
+        <div id="questionStage" class="question-stage">
+            <img id="questionImage" class="question-image" style="display:none;" alt=""/>
+            <h2 id="question" class="question-title">Pregunta</h2>
+
+            <div class="tile-grid">
+                <div class="tile tile-red" id="answer1">
+                    <span class="tile-icon tile-icon-triangle" aria-hidden="true"></span>
+                    <span id="answer1Text" class="tile-text">Answer</span>
+                    <div class="tile-bar" id="bar1"></div>
+                </div>
+                <div class="tile tile-blue" id="answer2">
+                    <span class="tile-icon tile-icon-diamond" aria-hidden="true"></span>
+                    <span id="answer2Text" class="tile-text">Answer</span>
+                    <div class="tile-bar" id="bar2"></div>
+                </div>
+                <div class="tile tile-yellow" id="answer3">
+                    <span class="tile-icon tile-icon-circle" aria-hidden="true"></span>
+                    <span id="answer3Text" class="tile-text">Answer</span>
+                    <div class="tile-bar" id="bar3"></div>
+                </div>
+                <div class="tile tile-green" id="answer4">
+                    <span class="tile-icon tile-icon-square" aria-hidden="true"></span>
+                    <span id="answer4Text" class="tile-text">Answer</span>
+                    <div class="tile-bar" id="bar4"></div>
+                </div>
+            </div>
+
+            <div id="revealPanel" class="reveal-panel">
+                <p class="eyebrow" id="revealEyebrow">Dato curioso</p>
+                <ul id="factsList" class="facts-list"></ul>
+                <ol id="revealLeaderboardList" class="podium-list"></ol>
+            </div>
+
+            <button onclick="endQuestion()" id="endQButton" class="btn-ghost end-btn">Finalizar pregunta ahora</button>
+            <button onclick="nextQuestion()" id="nextQButton" class="btn next-btn">Siguiente Pregunta</button>
+        </div>
+
+        <div id="podiumStage" class="podium-stage">
+            <p class="eyebrow" id="winnerTitle">Top 5</p>
+            <h1 class="stage-title">¡Terminamos!</h1>
+            <ol id="podiumList" class="podium-list"></ol>
+        </div>
+
+        <script src="../../socket.io/socket.io.js"></script>
+        <script src="../../js/libs/jqueryLibrary.js"></script>
+        <script src="../../js/libs/deparam.js"></script>
+        <script src="../../js/confetti.js"></script>
+        <script src="../../js/hostGame.js"></script>
+    </body>
+</html>

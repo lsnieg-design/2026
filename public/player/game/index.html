@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Trivia | Juegos de Año Nuevo 2026/2027</title>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../../css/base.css">
+        <link rel="stylesheet" href="../../css/playerGameView.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    </head>
+    <body>
+        <div id="playerStage" class="player-stage">
+            <div id="stats" class="player-topbar">
+                <span id="nameText" class="tnum">Nombre:</span>
+                <span id="scoreText" class="tnum">Puntos: 0</span>
+            </div>
+
+            <h2 id="questionText" class="question-text"></h2>
+            <h2 id="message" class="feedback-message"></h2>
+
+            <div id="answerGrid" class="answer-grid">
+                <button onclick="answerSubmitted(1)" id="answer1" class="tile tile-red">
+                    <span class="tile-icon tile-icon-triangle" aria-hidden="true"></span>
+                    <span id="answer1Text" class="tile-text"></span>
+                </button>
+                <button onclick="answerSubmitted(2)" id="answer2" class="tile tile-blue">
+                    <span class="tile-icon tile-icon-diamond" aria-hidden="true"></span>
+                    <span id="answer2Text" class="tile-text"></span>
+                </button>
+                <button onclick="answerSubmitted(3)" id="answer3" class="tile tile-yellow">
+                    <span class="tile-icon tile-icon-circle" aria-hidden="true"></span>
+                    <span id="answer3Text" class="tile-text"></span>
+                </button>
+                <button onclick="answerSubmitted(4)" id="answer4" class="tile tile-green">
+                    <span class="tile-icon tile-icon-square" aria-hidden="true"></span>
+                    <span id="answer4Text" class="tile-text"></span>
+                </button>
+            </div>
+        </div>
+
+        <script src="../../socket.io/socket.io.js"></script>
+        <script src="../../js/playerGame.js"></script>
+    </body>
+</html>

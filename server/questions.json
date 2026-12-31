@@ -1,0 +1,219 @@
+{
+  "title": "Juegos de Año Nuevo 2026/2027",
+  "questions": [
+    {
+      "question": "¿En qué personaje de ficción apareció convertido Javier Milei en un video generado con inteligencia artificial que difundió en diciembre?",
+      "answers": [
+        "Spider-Man",
+        "Capitán América",
+        "Iron Man",
+        "Batman"
+      ],
+      "correct": 2,
+      "type": "multiple"
+    },
+    {
+      "question": "¿Qué artista reunió a más de 300.000 personas en un recital gratuito en Rosario?",
+      "answers": [
+        "Charly García",
+        "Fito Páez",
+        "Abel Pintos",
+        "Andrés Calamaro"
+      ],
+      "correct": 2,
+      "type": "multiple"
+    },
+    {
+      "question": "¿Después de cuántos años de ciclo televisivo tuvo Mirtha Legrand su despedida especial de la televisión en 2026?",
+      "answers": [
+        "40 años",
+        "50 años",
+        "58 años",
+        "65 años"
+      ],
+      "correct": 3,
+      "type": "multiple",
+      "verify": "La cifra de 58 años quedó pendiente de verificación por la autora."
+    },
+    {
+      "question": "¿Por qué Nicole Neumann terminó protagonizando una polémica por un pancho?",
+      "answers": [
+        "La fotografiaron comiendo un pancho pese a ser vegana.",
+        "La fotografiaron en una panchería y aclaró que solamente había comido nachos.",
+        "Criticó públicamente el precio de los panchos.",
+        "Se peleó con el dueño de un local de comidas."
+      ],
+      "correct": 2,
+      "type": "multiple"
+    },
+    {
+      "question": "¿Qué le pasó a Luis Ventura durante una transmisión televisiva?",
+      "answers": [
+        "Se quedó dormido en vivo.",
+        "Criticó a Marcelo Tinelli sin darse cuenta de que tenía el micrófono abierto.",
+        "Se olvidó el nombre de su programa.",
+        "Se fue del estudio en medio de una entrevista."
+      ],
+      "correct": 2,
+      "type": "multiple"
+    },
+    {
+      "question": "El fenómeno therian se metió entre las búsquedas más populares de Argentina en 2026. ¿A qué hace referencia?",
+      "answers": [
+        "Personas que se identifican internamente con un animal no humano.",
+        "Personas que imitan bailes de animales.",
+        "Un nuevo deporte extremo.",
+        "Una aplicación para adoptar mascotas."
+      ],
+      "correct": 1,
+      "type": "multiple"
+    },
+    {
+      "question": "¿Qué competencia insólita se organizó en Argentina y llegó a tener repercusión internacional?",
+      "answers": [
+        "Mundial de DJs de cumbia.",
+        "Mundial de tecladistas de cumbia.",
+        "Mundial de cantantes de karaoke.",
+        "Mundial de bailarines de cuarteto."
+      ],
+      "correct": 2,
+      "type": "multiple"
+    },
+    {
+      "question": "Durante la entrevista de Javier Milei con Pedro Rosemblat, alguien contó cuántas veces el Presidente repitió «digamos». ¿Cuál fue el resultado?",
+      "answers": [
+        "127 veces",
+        "256 veces",
+        "393 veces",
+        "512 veces"
+      ],
+      "correct": 3,
+      "type": "multiple"
+    },
+    {
+      "question": "En una sesión del Congreso, un diputado apareció con una máquina para hacer pochoclos y repartió bolsas entre sus colegas.",
+      "answers": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct": 1,
+      "type": "truefalse",
+      "explanation": "¡Sí! Fue Esteban Paulón, durante el informe de gestión de Manuel Adorni. La idea era hacer referencia a que la sesión estaría «picante»."
+    },
+    {
+      "question": "En un encuentro partidario, se proyectó un video hecho con inteligencia artificial en el que Javier Milei y Karina Milei peleaban contra cucarachas vestidas con remeras comunistas.",
+      "answers": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct": 1,
+      "type": "truefalse",
+      "explanation": "¡Sí! Ocurrió en un encuentro de La Libertad Avanza en octubre de 2026."
+    },
+    {
+      "question": "Una diputada comparó a Manuel Adorni con el aloe vera porque, según ella, cada día le descubrían más propiedades.",
+      "answers": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct": 1,
+      "type": "truefalse",
+      "explanation": "¡Sí! La frase fue de Myriam Bregman y se viralizó durante el informe de Adorni en Diputados."
+    },
+    {
+      "question": "En una sesión legislativa de Salta, una diputada imitó la voz de Juan Domingo Perón durante una discusión sobre la provisión de agua en los recitales.",
+      "answers": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct": 1,
+      "type": "truefalse",
+      "explanation": "¡Sí! La protagonista fue Socorro Villamayor, en un debate que terminó incluyendo chicanas y referencias históricas."
+    },
+    {
+      "question": "En el Congreso se presentó un proyecto para que todas las sesiones legislativas comenzaran con una canción elegida por votación en redes sociales.",
+      "answers": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct": 2,
+      "type": "truefalse",
+      "explanation": "Falso. No hay registro de una iniciativa así. Esta fue inventada para el juego."
+    },
+    {
+      "question": "Se presentó un proyecto de ley para crear un Ministerio Nacional del Meme, encargado de regular los memes políticos que circulan por redes sociales.",
+      "answers": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct": 2,
+      "type": "truefalse",
+      "explanation": "Falso. No existió ese proyecto. ¡Pero más de uno lo creería!"
+    },
+    {
+      "question": "Un diputado presentó un proyecto para que cada funcionario público tuviera que declarar oficialmente si tenía perros, gatos o algún otro animal como mascota.",
+      "answers": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct": 2,
+      "type": "truefalse",
+      "explanation": "Falso. Es inventada para el juego."
+    },
+    {
+      "question": "Teniendo en cuenta la fecha probable de nacimiento del hijo de la China Suárez y Mauro Icardi, ¿de qué signo sería?",
+      "answers": [
+        "Géminis",
+        "Cáncer",
+        "Leo",
+        "Escorpio"
+      ],
+      "correct": 2,
+      "type": "multiple"
+    },
+    {
+      "question": "¿Qué significa LORE?",
+      "answers": [
+        "Una persona que tiene mucha fama en redes sociales.",
+        "La historia de fondo o el pasado de una persona, lleno de anécdotas y acontecimientos.",
+        "Una forma de describir algo que está de moda.",
+        "Una historia inventada para conseguir seguidores."
+      ],
+      "correct": 2,
+      "type": "multiple"
+    },
+    {
+      "question": "¿Qué significa FUNAR a alguien?",
+      "answers": [
+        "Hacerle una broma pesada.",
+        "Dejar de seguirlo en todas las redes sociales.",
+        "Exponerlo o denunciarlo públicamente en redes sociales.",
+        "Convertirlo en viral por algo gracioso."
+      ],
+      "correct": 3,
+      "type": "multiple"
+    },
+    {
+      "question": "¿Qué significa el famoso SIX SEVEN (6-7)?",
+      "answers": [
+        "Una manera de indicar que algo está más o menos bien.",
+        "Un código o gesto de complicidad que se volvió viral entre las nuevas generaciones.",
+        "Una forma de decir que alguien tiene entre 6 y 7 años.",
+        "Una tendencia de baile de TikTok."
+      ],
+      "correct": 2,
+      "type": "multiple"
+    },
+    {
+      "question": "¿Qué es hacer LOOKSMAXXING?",
+      "answers": [
+        "Buscar la ropa más cara para mejorar la apariencia.",
+        "Intentar mejorar la apariencia física al máximo.",
+        "Usar filtros para modificar las fotos.",
+        "Copiar el estilo de una celebridad."
+      ],
+      "correct": 2,
+      "type": "multiple"
+    }
+  ]
+}

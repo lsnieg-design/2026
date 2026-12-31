@@ -1,0 +1,95 @@
+.error-text {
+    display: none;
+    color: var(--color-tile-red);
+    font-weight: 800;
+    text-align: center;
+    margin: 14px 0 0;
+}
+.error-text.is-visible {
+    display: block;
+}
+
+.lobby-wrap {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 24px 60px;
+    text-align: center;
+}
+
+.pin-display {
+    font-family: var(--font-display);
+    font-size: clamp(48px, 10vw, 88px);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin: 6px 0 36px;
+    color: var(--color-paper);
+    animation: pinPop 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes pinPop {
+    from { opacity: 0; transform: scale(0.85); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.lobby-panel {
+    background: var(--color-panel);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    padding: 24px;
+    margin-bottom: 28px;
+    min-height: 220px;
+}
+
+.lobby-panel-head {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--color-paper-dim);
+    margin-bottom: 16px;
+}
+
+.player-chip-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.player-chip {
+    background: var(--color-accent);
+    color: var(--color-paper);
+    font-weight: 800;
+    font-size: 15px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    animation: chipIn 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.player-chip:nth-child(4n+1) { background: var(--color-tile-blue); }
+.player-chip:nth-child(4n+2) { background: var(--color-tile-green); }
+.player-chip:nth-child(4n+3) { background: var(--color-tile-yellow); color: var(--color-ink); }
+.player-chip:nth-child(4n+4) { background: var(--color-tile-red); }
+
+@keyframes chipIn {
+    from { opacity: 0; transform: translateY(10px) scale(0.8); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.empty-state {
+    color: var(--color-paper-dim);
+    font-style: italic;
+    margin-top: 12px;
+}
+
+#start {
+    max-width: 320px;
+    margin: 0 auto;
+}
+
+.reset-btn {
+    display: block;
+    margin: 14px auto 0;
+    color: var(--color-tile-red);
+}
